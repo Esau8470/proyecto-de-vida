@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Proyecto de Vida</title>
+  <style>
+    /* ----- ESTILOS GENERALES ----- */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #121212;
+      color: #e0e0e0;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, rgb(255,0,0), rgb(0,255,255), rgb(0,0,255));
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+      animation: rgbShift 8s infinite linear;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      text-shadow: 0 0 15px rgba(255,255,255,0.8);
+    }
+
+    @keyframes rgbShift {
+      0% { background: linear-gradient(135deg, red, cyan, blue); }
+      33% { background: linear-gradient(135deg, green, magenta, orange); }
+      66% { background: linear-gradient(135deg, blue, lime, purple); }
+      100% { background: linear-gradient(135deg, red, cyan, blue); }
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #1f1f1f;
+      border-bottom: 2px solid #333;
+    }
+
+    nav a {
+      color: white;
+      padding: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: rgb(0,255,255);
+      text-shadow: 0 0 10px rgb(0,255,255);
+    }
+
+    /* ----- SECCIONES ----- */
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 1rem;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1rem;
+      color: rgb(246, 255, 0);
+      text-shadow: 0 0 10px rgb(234, 255, 0);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #1e1e1e;
+      border-radius: 15px;
+      padding: 1.5rem;
+      box-shadow: 0 0 15px rgba(0,255,255,0.3);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 0 25px rgba(255, 0, 149, 0.6), 0 0 40px rgba(255, 0, 0, 0.4);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      padding: 0.5rem;
+      background: #1e1e1e;
+      margin: 0.3rem 0;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,255,255,0.2);
+      transition: 0.3s;
+    }
+
+    ul li:hover {
+      background: #292929;
+      color: rgb(229, 255, 0);
+      box-shadow: 0 0 15px rgba(255, 247, 0, 0.649);
+    }
+
+    footer {
+      background: #1f1f1f;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      border-top: 2px solid #333;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mi Proyecto de Vida</h1>
+    <p>Construyendo mi futuro paso a paso</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#metas">Metas</a>
+    <a href="#educacion">Educación</a>
+    <a href="#valores">Valores</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Bienvenida/o a mi proyecto de vida</h2>
+    <p>Este sitio refleja mis metas, aspiraciones y los valores que guiarán mi camino hacia el futuro.</p>
+    <p>Mi nomnbre es Jefferson Esau Caseros Ramirez</p>
+    <p>un estudiante comprometido con mi formación, que sueña con alcanzar sus metas y dejar una huella positiva en el mundo</p>
+    <p>Mi propósito es crecer como persona, ser un profesional exitoso y aportar con mis valores y conocimientos a mi familia y comunidad</p>
+    <p>La disciplina que aplico en mi vida es la misma que me impulsa en mi carrera: esfuerzo constante, superación diaria y nunca rendirme hasta alcanzar mis metas.</p>
+  </section>
+
+  <section id="metas">
+    <h2>Mis Metas</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Corto Plazo</h3>
+        <p>Poder graduarme y primero Dios conseguir un trabajo para poder ayudar a mis padres</p>
+      </div>
+      <div class="card">
+        <h3>Mediano Plazo</h3>
+        <p>incribirme a un curso de ingles para poder conseguir trabajo mas facil y entrar a la universidad</p>
+      </div>
+      <div class="card">
+        <h3>Largo Plazo</h3>
+        <p>comvertirme en un profecional, y ayudar a mi fammilia y comprarme una moto😛</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="educacion">
+    <h2>Educación</h2>
+    <p>La educación es la base de mi crecimiento personal y profesional. Planeo seguir aprendiendo constantemente.</p>
+    <p>Título en curso: bachillerato en ciensias y letras con orientacion en computacion</p>
+<p>Nombre de la institución educativa: instituto profecional de computacion I.P.C.</p>
+<P>Fecha de inicio y estado actual: 2024- presente (en curso,2do año)</p>
+<P>Año actual: 5to bachilletao en computacion</p>
+  </section>
+
+  <section id="valores">
+    <h2>Mis Valores</h2>
+    <ul>
+      <li>Responsabilidad</li>
+      <li>Respeto</li>
+      <li>Honestidad</li>
+      <li>Perseverancia</li>
+    </ul>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Puedes escribirme a: <strong>jeffersonesaucaseros@gmail.com</strong></p>
+    <p>Numero de telefono:5860-0300</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Mi Proyecto de Vida - Esau Caseros</p>
+  </footer>
+</body>
+</html>
